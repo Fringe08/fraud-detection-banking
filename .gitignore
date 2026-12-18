@@ -1,0 +1,8 @@
+# Large dataset (GitHub rejects files over 100 MB)
+*.csv
+
+# Jupyter and Anaconda working files
+.ipynb_checkpoints/
+anaconda_projects/
+jupyter_runtime/
+__pycache__/
